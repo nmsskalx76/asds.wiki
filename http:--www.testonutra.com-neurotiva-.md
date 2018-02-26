@@ -1,0 +1,3 @@
+Medical professionals finish that many things can ignite neck pain: operating at a computer over lengthy periods of time or truely having negative posture. A quantity of factors can cause stiffness within the neck. Such ache does not must be your steady companion. Getting the first-class possible take [NeuroTiva](http://www.testonutra.com/neurotiva/) care of your ache is simply a count number of taking control of your neck pain by using taking over an advocacy function on your care.
+
+[http://www.testonutra.com/neurotiva/](http://www.testonutra.com/neurotiva/)
